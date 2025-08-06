@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Banco Tatiane Moreno</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="responsivostyle.css" />
+
+
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Banco Tatiane Moreno</h1>
+    </header>
+
+    <!-- Menu Principal -->
+    <main id="main-menu">
+      <button onclick="abrirFormulario()">Abra sua conta</button>
+      <button onclick="abrirLogin()">Entrar</button>
+    </main>
+
+    <!-- Formulário de Abertura de Conta -->
+    <section id="formulario" class="hidden">
+      <h2>Abertura de Conta</h2>
+      <form id="contaForm">
+        <input type="text" placeholder="Nome completo" name="nome" required />
+        <input type="text" placeholder="CPF" name="cpf" required />
+        <input type="tel" placeholder="Telefone" name="telefone" required />
+        <input type="text" placeholder="Endereço" name="endereco" required />
+        <input type="email" placeholder="Email" name="email" required />
+        <input type="password" placeholder="Senha (padrão 123456)" name="senha" value="123456" required />
+        <div class="botoes">
+          <button type="submit">Salvar conta</button>
+          <button type="button" onclick="cancelar()">Cancelar</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Tela de Login -->
+    <section id="login" class="hidden">
+      <h2>Login</h2>
+      <form id="loginForm">
+        <input type="text" placeholder="Email ou CPF" name="identificador" required />
+        <input type="password" placeholder="Senha" name="senha" required />
+        <div class="botoes">
+          <button type="submit">Entrar</button>
+          <button type="button" onclick="cancelar()">Cancelar</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Página do Usuário Logado -->
+    <section id="usuario" class="hidden">
+      <h2>Bem-vindos ao Banco Tati</h2>
+      <p>Saldo disponível: <strong>R$ 100.000,00</strong></p>
+      <button onclick="sair()">Sair</button>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="dark.js"></script>
+
+</body>
+</html>
